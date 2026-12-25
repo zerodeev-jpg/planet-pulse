@@ -86,7 +86,7 @@ export const ARTICLES = [
     xPost: {
       date: "Dec 25",
       text: "🚨 A mammal unknown to science was hiding in Colorado. The Miipʉvʉchi shrew is ~3 inches long, lighter than a nickel — and the first new U.S. land mammal found from fresh specimens since 1938. Only 9 have ever been found. 🌍 #Science #Wildlife #Colorado",
-      url: "https://x.com/PlanetPulse247",
+      url: "https://x.com/PlanetPulse247/status/2136461266726146368",
       replies: "0",
       reposts: "0",
       likes: "0",
