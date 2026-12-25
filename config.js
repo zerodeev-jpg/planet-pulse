@@ -22,7 +22,7 @@ export const SITE = {
     bio: "Tracking the shifts shaping our planet across climate, science, energy, and world events. Short updates break on X; deeper context lives here.",
     joined: "24/7 Feed",
     stats: [
-      { label: "Essays published", value: "07" },
+      { label: "Essays published", value: "08" },
       { label: "Topic desks", value: "04" },
       { label: "Feed cadence", value: "Daily" },
     ],
@@ -74,6 +74,121 @@ export const SITE = {
 
 export const ARTICLES = [
   {
+    number: "08",
+    slug: "star-siphoning-planet-atmosphere-hubble",
+    title: "Hubble caught a star siphoning its planet's atmosphere",
+    excerpt:
+      "Gas escaping the young planet DS Tucanae A b is not blowing away into space. Hubble shows it streaming toward its star, trapped by the star's magnetic field in a process never seen before.",
+    topic: "Science",
+    date: "Dec 25, 2026",
+    readTime: "4 min read",
+    featured: true,
+    xPost: {
+      date: "Dec 25",
+      text: "🚨 Hubble just caught a star siphoning its planet's atmosphere. Gas from DS Tucanae A b is streaming TOWARD its star at up to 400 km/s — trapped by its magnetic field in a never-before-seen 'magnetic siphoning'. 🔭 #Space #Hubble #Exoplanets",
+      url: "https://x.com/PlanetPulse247",
+      replies: "0",
+      reposts: "0",
+      likes: "0",
+    },
+    sections: [
+      {
+        id: "gas-flowing-the-wrong-way",
+        heading: "The gas is flowing the wrong way",
+        blocks: [
+          {
+            type: "p",
+            text: "A young planet is losing its atmosphere — but the escaping gas is not blowing away into space. It is streaming back toward its star, and the star appears to be swallowing it.",
+          },
+          {
+            type: "p",
+            text: "Astronomers using the NASA/ESA Hubble Space Telescope announced the finding on 24 December 2026, with the study published in Nature Astronomy. NASA and ESA call it magnetic siphoning, and say it is a never-before-seen example of a magnetic star–planet interaction.",
+          },
+          {
+            type: "p",
+            text: "The planet is DS Tucanae A b, a warm, Neptune-sized world about 140 light-years from Earth. It orbits its young, Sun-like star, DS Tuc A, once every eight days, at a distance of less than 13 million kilometres — less than 8 million miles. That is far closer than Mercury orbits our Sun, and it puts the planet in the firing line of an active young star's winds and radiation.",
+          },
+        ],
+      },
+      {
+        id: "a-puzzle-years-in-the-making",
+        heading: "A puzzle years in the making",
+        blocks: [
+          {
+            type: "p",
+            text: "NASA's TESS satellite discovered DS Tucanae A b in 2019, when the planet crossed in front of its star and briefly dimmed its light. Because the planet sits so close to an active star, astronomers immediately saw it as a prime target for studying how atmospheres escape.",
+          },
+          {
+            type: "p",
+            text: "A team led by Leonardo dos Santos, an associate astronomer at the Space Telescope Science Institute, first observed the planet with Hubble in 2020. Hubble can see ultraviolet light, which let the team study the planet's upper atmosphere and track the motion of escaping hydrogen gas.",
+          },
+          {
+            type: "p",
+            text: "What they found did not match expectations. The hydrogen was streaming toward the star at between 100 and 400 kilometres per second — 60 to 250 miles per second. The team had expected the star's winds to push gas outward, away from the star, not inward. They also detected hydrogen both ahead of and behind the planet in its orbit.",
+          },
+          {
+            type: "quote",
+            text: "When I analyzed that data, I realized that there was something interesting happening, but we didn't know exactly what it was. With more observations came more questions. We spent a few years trying to make heads or tails of what we were observing. — Leonardo dos Santos, Space Telescope Science Institute",
+          },
+        ],
+      },
+      {
+        id: "caught-by-magnetic-field-lines",
+        heading: "Caught by the star's magnetic field lines",
+        blocks: [
+          {
+            type: "p",
+            text: "To explain the inward flow, the team compared their observations with models created by co-author Andres Presa of Leiden University in the Netherlands. The best explanation: the planet's escaping atmosphere is being trapped by the star's magnetic field lines and funnelled toward the star.",
+          },
+          {
+            type: "p",
+            text: "Like Earth, a star like DS Tuc A has north and south magnetic poles. But a young, active star is made of plasma, so its magnetic field is far messier. Some field lines loop from pole to pole, some form small loops on the surface, and others curve outward into space. If escaping gas travels inward far enough to meet those field lines, it can be captured and guided along them, splitting toward the star's magnetic poles.",
+          },
+          {
+            type: "p",
+            text: "As dos Santos put it, you need a strong atmospheric outflow from the planet to make its way inward until it intersects and is captured by the star's magnetic field. The gas then streams along those lines and is swallowed into the star.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Planet: DS Tucanae A b, a warm, Neptune-sized world.",
+              "Orbit: once every eight days, under 13 million km from its star.",
+              "Distance from Earth: about 140 light-years.",
+              "Escaping hydrogen speed: 100–400 km per second, toward the star.",
+              "Estimated loss: more than four Earth masses per billion years.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "a-planet-that-could-be-stripped-bare",
+        heading: "A planet that could be stripped to its core",
+        blocks: [
+          {
+            type: "p",
+            text: "The stakes for the planet are high. Researchers estimate it may be losing material at a rate of more than four Earth masses per billion years. The planet itself is less than 15 times the mass of Earth, so if that pace continued, its huge atmosphere could eventually evaporate completely, leaving only a dense, rocky core.",
+          },
+          {
+            type: "p",
+            text: "That fate is not certain. The evaporation rate is likely to slow as the star ages and becomes less active. And as light hydrogen escapes, the atmosphere that remains becomes richer in heavier elements, which are harder to strip away. The planet's future depends on a race between the star calming down and the atmosphere draining away — and Hubble has caught that race while it is still being run.",
+          },
+          {
+            type: "p",
+            text: "The bigger question is how common this is. The team now has a new Hubble programme to look for similar signs in other planetary systems. Co-author Parke Loyd, a research scientist at Eureka Scientific, says there are initial indications that many planets have escaping atmospheres, and that this might become a pattern.",
+          },
+          {
+            type: "p",
+            text: "If so, magnetic siphoning could be one of the hidden forces deciding what kind of planet survives a star's violent youth — whether a young world keeps its thick atmosphere, or ends up as a bare rock. For now, DS Tucanae A b is the first clear case of a star drinking its planet's air, one magnetic field line at a time.",
+          },
+          {
+            type: "p",
+            text: "Sources: NASA Science, “NASA's Hubble Telescope Spots Host Star Stripping Planet's Atmosphere” (24 Dec 2026); ESA/Hubble Science Release heic2615 (24 Dec 2026); study published in Nature Astronomy (Dec 2026).",
+          },
+        ],
+      },
+    ],
+  },
+  {
     number: "07",
     slug: "first-new-us-land-mammal-in-88-years",
     title: "A three-inch shrew rewrites the U.S. mammal map",
@@ -82,7 +197,7 @@ export const ARTICLES = [
     topic: "Science",
     date: "Dec 25, 2026",
     readTime: "4 min read",
-    featured: true,
+    featured: false,
     xPost: {
       date: "Dec 25",
       text: "🚨 A mammal unknown to science was hiding in Colorado. The Miipʉvʉchi shrew is ~3 inches long, lighter than a nickel — and the first new U.S. land mammal found from fresh specimens since 1938. Only 9 have ever been found. 🌍 #Science #Wildlife #Colorado",
