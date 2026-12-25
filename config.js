@@ -85,7 +85,7 @@ export const ARTICLES = [
     xPost: {
       date: "Dec 25",
       text: "🦀 Christmas Island is spending Christmas in RED.\n\nMore than 100 million red crabs are marching from rainforest to sea — roads closed, bridges built just for them.\n\nWould you drive through this? Full story in reply 👇 #ChristmasIsland #Nature",
-      url: "https://x.com/PlanetPulse247",
+      url: "https://x.com/PlanetPulse247/status/2136476916710355238",
       replies: "0",
       reposts: "0",
       likes: "0",
