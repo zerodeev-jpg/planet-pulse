@@ -22,7 +22,7 @@ export const SITE = {
     bio: "Tracking the shifts shaping our planet across climate, science, energy, and world events. Short updates break on X; deeper context lives here.",
     joined: "24/7 Feed",
     stats: [
-      { label: "Essays published", value: "06" },
+      { label: "Essays published", value: "07" },
       { label: "Topic desks", value: "04" },
       { label: "Feed cadence", value: "Daily" },
     ],
@@ -74,6 +74,112 @@ export const SITE = {
 
 export const ARTICLES = [
   {
+    number: "07",
+    slug: "first-new-us-land-mammal-in-88-years",
+    title: "A three-inch shrew rewrites the U.S. mammal map",
+    excerpt:
+      "The Miipʉvʉchi shrew is lighter than a nickel, known from only nine individuals, and the first new U.S. land mammal described from fresh specimens since 1938.",
+    topic: "Science",
+    date: "Dec 25, 2026",
+    readTime: "4 min read",
+    featured: true,
+    xPost: {
+      date: "Dec 25",
+      text: "🚨 A mammal unknown to science was hiding in Colorado. The Miipʉvʉchi shrew is ~3 inches long, lighter than a nickel — and the first new U.S. land mammal found from fresh specimens since 1938. Only 9 have ever been found. 🌍 #Science #Wildlife #Colorado",
+      url: "https://x.com/PlanetPulse247",
+      replies: "0",
+      reposts: "0",
+      likes: "0",
+    },
+    sections: [
+      {
+        id: "unknown-to-science",
+        heading: "Unknown to science, hiding in Colorado",
+        blocks: [
+          {
+            type: "p",
+            text: "A mammal unknown to science was hiding in the mountains of Colorado. It is about three inches long, weighs less than a U.S. nickel, and only nine individuals have ever been found.",
+          },
+          {
+            type: "p",
+            text: "Meet the Miipʉvʉchi shrew, pronounced “me-poo-vooch.” Scientists at the University of Colorado Boulder say it is the first new land mammal described in the United States from newly collected specimens since a Texas pocket mouse in 1938 — a gap of 88 years.",
+          },
+          {
+            type: "p",
+            text: "That detail matters. New mammal species are still recognised when DNA analysis shows that animals once grouped together are really separate species. This discovery was different: researchers collected an unfamiliar animal in the wild and eventually proved it belonged to a species nobody had described before.",
+          },
+        ],
+      },
+      {
+        id: "found-by-accident",
+        heading: "Found by accident, confirmed over 14 years",
+        blocks: [
+          {
+            type: "p",
+            text: "Ecologist Christy McCain was not searching for a new species. She was studying how Colorado mammals are distributed across elevations, and whether warming temperatures and changing rainfall are pushing them into new territory.",
+          },
+          {
+            type: "p",
+            text: "In 2012, seven unusually small shrews turned up in traps set for insects in the San Juan Mountains. Their skulls were paper-thin and only about half an inch long, with a long, pointed nose and distinctive teeth.",
+          },
+          {
+            type: "p",
+            text: "McCain returned in 2024 with traps designed for shrews and caught just two more. Across the region, her team has logged more than 125,000 trap nights and caught nearly 250 shrews in total. Only nine belonged to this mystery group.",
+          },
+          {
+            type: "p",
+            text: "Micro-CT scans of the skull and teeth, together with genome sequencing, finally confirmed that the animals formed a distinct species, Sorex miipuvuchi. Its name comes from the Ute word for “tiny,” chosen to recognise the Ute people and the history of the land.",
+          },
+        ],
+      },
+      {
+        id: "smaller-than-a-nickel",
+        heading: "Smaller than a nickel, confined to one mountain band",
+        blocks: [
+          {
+            type: "p",
+            text: "The Miipʉvʉchi shrew measures about three inches from nose to rump and weighs roughly 1.1 to 3 grams. Even the heaviest known specimen weighs less than a U.S. nickel, making it one of the smallest mammals known.",
+          },
+          {
+            type: "ul",
+            items: [
+              "Known from only nine individuals.",
+              "Found at just two sites on Haycamp Mesa, about 5.3 miles apart.",
+              "Lives between roughly 7,600 and 8,500 feet in elevation.",
+              "Likely has the smallest range of any mammal in Colorado.",
+            ],
+          },
+          {
+            type: "quote",
+            text: "It's very inspiring to walk into the mountains of Colorado and find a species that no one knew existed.",
+          },
+        ],
+      },
+      {
+        id: "big-warning",
+        heading: "Why a tiny animal carries a big warning",
+        blocks: [
+          {
+            type: "p",
+            text: "A species found in only a few places can be harmed by a single local disturbance. The shrew's habitat is already facing rising temperatures, grazing pressure and wildfire. When researchers returned in 2024, a fire had swept through part of the study area only a week earlier. The shrews were still there, but a more intense fire could have a very different result.",
+          },
+          {
+            type: "p",
+            text: "Scientists still do not know the shrew's total population, its full distribution, or whether it is truly rare or simply extremely difficult to catch. More surveys are planned.",
+          },
+          {
+            type: "p",
+            text: "For now, the Miipʉvʉchi shrew is a reminder that the map of life is unfinished — even in one of the best-studied countries on Earth, and even among mammals. There could be more new organisms waiting in a favourite national park, or even a backyard.",
+          },
+          {
+            type: "p",
+            text: "Sources: University of Colorado Boulder (Dec. 15, 2026); McCain et al., Journal of Mammalogy (2026), DOI 10.1093/jmammal/gyag112.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     number: "01",
     slug: "reading-global-shifts-beyond-the-headline",
     title: "Reading global shifts beyond the headline",
@@ -82,7 +188,7 @@ export const ARTICLES = [
     topic: "World",
     date: "Dec 18, 2026",
     readTime: "5 min read",
-    featured: true,
+    featured: false,
     xPost: {
       date: "Dec 18",
       text: "Most major world stories do not start the morning they trend. They build quietly across supply chains, weather patterns, and policy drafts for months before the first headline hits.",
