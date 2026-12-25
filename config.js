@@ -86,7 +86,7 @@ export const ARTICLES = [
     xPost: {
       date: "Dec 25",
       text: "🚨 Hubble just caught a star siphoning its planet's atmosphere. Gas from DS Tucanae A b is streaming TOWARD its star at up to 400 km/s — trapped by its magnetic field in a never-before-seen 'magnetic siphoning'. 🔭 #Space #Hubble #Exoplanets",
-      url: "https://x.com/PlanetPulse247",
+      url: "https://x.com/PlanetPulse247/status/2136470375865233708",
       replies: "0",
       reposts: "0",
       likes: "0",
