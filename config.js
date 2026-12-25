@@ -22,7 +22,7 @@ export const SITE = {
     bio: "Tracking the shifts shaping our planet across climate, science, energy, and world events. Short updates break on X; deeper context lives here.",
     joined: "24/7 Feed",
     stats: [
-      { label: "Essays published", value: "08" },
+      { label: "Essays published", value: "09" },
       { label: "Topic desks", value: "04" },
       { label: "Feed cadence", value: "Daily" },
     ],
@@ -74,6 +74,71 @@ export const SITE = {
 
 export const ARTICLES = [
   {
+    number: "09",
+    slug: "christmas-island-100-million-red-crabs",
+    title: "Christmas Island turned red: 100 million crabs are on the march",
+    excerpt: "On a tiny Australian island in the Indian Ocean, more than 100 million red crabs are marching from rainforest to sea — closing roads, crossing bridges built for them, and timing their spawning to the moon.",
+    topic: "World",
+    date: "Dec 25, 2026",
+    readTime: "4 min read",
+    featured: true,
+    xPost: {
+      date: "Dec 25",
+      text: "🦀 Christmas Island is spending Christmas in RED.\n\nMore than 100 million red crabs are marching from rainforest to sea — roads closed, bridges built just for them.\n\nWould you drive through this? Full story in reply 👇 #ChristmasIsland #Nature",
+      url: "https://x.com/PlanetPulse247",
+      replies: "0",
+      reposts: "0",
+      likes: "0",
+    },
+    sections: [
+      {
+        id: "an-island-spending-christmas-in-red",
+        heading: "An island spending Christmas in red",
+        blocks: [
+            { type: "p", text: "Christmas Island is living up to its name in the most literal way possible this week — except the colour of the season is not tinsel. It is crab red." },
+            { type: "p", text: "On this tiny Australian territory in the Indian Ocean, more than 100 million red crabs have begun their annual migration from the rainforest to the sea, AFP reported in November, citing Parks Australia. The march was still reshaping daily life on Christmas Eve: the island's road access board reported on 24 December that crabs were still crossing roads, seven of 24 listed roads and tracks were closed, and male crabs had started walking back toward the forest." },
+            { type: "p", text: "The whole island is just 135 square kilometres. It sits about 350 kilometres south of Indonesia and more than a thousand kilometres from the Australian mainland, which makes the scale of the spectacle even harder to picture: a red tide of land crabs, pouring through forest, across roads, over bridges and down to the shoreline, on one of the most isolated inhabited islands on Earth." },
+        ],
+      },
+      {
+        id: "rain-starts-it-the-moon-finishes-it",
+        heading: "Rain starts it, the moon finishes it",
+        blocks: [
+            { type: "p", text: "The migration runs on two clocks. The first is the weather. Red crabs spend most of the year in burrows in the rainforest, and they wait for the first heavy rain of the wet season before setting off. This season, that movement began in mid-November." },
+            { type: "p", text: "The second clock is the moon. Parks Australia says red crabs always spawn before dawn, on a receding high tide, during the last quarter of the moon. So the crabs are not just walking to the coast — they are racing a lunar deadline. If the rain comes too late, some crabs simply stay in their burrows and wait for the next month's window instead." },
+            { type: "p", text: "For this season, the Christmas Island Tourism Association listed possible spawning dates of 4–6 November and 5–6 December 2026, with one more window still ahead on 2–3 January 2027, give or take a day either side. Each female can carry up to 100,000 eggs, released into the sea at the shoreline before dawn." },
+        ],
+      },
+      {
+        id: "roads-close-bridges-open",
+        heading: "Roads close, bridges open",
+        blocks: [
+            { type: "p", text: "Humans on Christmas Island plan around the crabs, not the other way round. Sections of road close for part or all of the day during the peak migration, often at short notice. The Christmas Island Road Access Board — known, perfectly, as CRAB — publishes updates on which roads are shut, and drivers are warned to check before they travel." },
+            { type: "p", text: "The island has also built for the migration. Crab bridges carry the animals over busy roads, and crossings in the road surface steer them underneath. The tourism association names Drumsite, Flying Fish Cove, Ethel Beach and Greta Beach as the easiest places to watch the migration and spawning." },
+            { type: "quote", text: "“People travel from around the world to witness this incredible wildlife spectacle on Christmas Island.” — Chris Chartres, Parks Australia's Christmas Island National Park Manager" },
+        ],
+      },
+      {
+        id: "the-comeback-behind-the-spectacle",
+        heading: "The comeback behind the spectacle",
+        blocks: [
+            { type: "p", text: "The most hopeful part of this year's march is what it says about recovery. Yellow crazy ants — an introduced species named for their frenetic behaviour when disturbed — had displaced an estimated tens of millions of red crabs by occupying their burrows. Conservation work to control the ants has seen the crab population rebound from around 50 million to more than 100 million." },
+            { type: "p", text: "“That's a great sign the population is thriving,” Chartres told AFP. “Red crabs are the island's keystone species. They play a critical role in maintaining the health of the forest, so when the crabs are doing well, the whole ecosystem benefits.”" },
+            { type: "p", text: "That keystone role is easy to underestimate. Red crabs eat fallen leaves, fruit, flowers and seedlings, and their burrowing turns and aerates the soil. Parks Australia describes them as a major determinant of the structure and composition of the Christmas Island forest — in other words, the crabs quite literally help decide what the rainforest looks like." },
+        ],
+      },
+      {
+        id: "why-the-world-watches",
+        heading: "Why the world watches",
+        blocks: [
+            { type: "p", text: "Sir David Attenborough has described the red crab migration as among his all-time greatest television moments, and it is not hard to see why. Few wildlife events combine this much colour, this much movement and this much precision: tens of millions of animals, one small island, and a spawning appointment set by rain, tide and moon." },
+            { type: "p", text: "There is also a quieter lesson in it. The migration looks unstoppable, but within living memory the population had been cut roughly in half by an introduced ant. The red carpet covering Christmas Island's roads this Christmas is not just a spectacle — it is evidence that sustained conservation work can bring a keystone species back." },
+            { type: "p", text: "And the season is not over yet. With males already turning for home and another possible spawning window on 2–3 January, Christmas Island may start the new year the same way it is ending this one: in red." },
+        ],
+      },
+    ],
+  },
+  {
     number: "08",
     slug: "star-siphoning-planet-atmosphere-hubble",
     title: "Hubble caught a star siphoning its planet's atmosphere",
@@ -82,7 +147,7 @@ export const ARTICLES = [
     topic: "Science",
     date: "Dec 25, 2026",
     readTime: "4 min read",
-    featured: true,
+    featured: false,
     xPost: {
       date: "Dec 25",
       text: "🚨 Hubble just caught a star siphoning its planet's atmosphere. Gas from DS Tucanae A b is streaming TOWARD its star at up to 400 km/s — trapped by its magnetic field in a never-before-seen 'magnetic siphoning'. 🔭 #Space #Hubble #Exoplanets",
